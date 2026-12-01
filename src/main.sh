@@ -38,7 +38,9 @@ package() {
     if [ "$PACKAGE_EXT" = ".tar.gz" ]; then
         SAT/sat package "$SALOME_VERSION" -b --without_properties not_in_package:'yes'
     else
-        SAT/sat package_dmg "$SALOME_VERSION" --replace --icon "$SCRIPT_DIR"/salome.png
+        SAT/sat package "$SALOME_VERSION" --without_properties not_in_package:'yes' --replace --no_test --icon "$SCRIPT_DIR"/salome.png -a dmg \
+            --backgrounds "$SCRIPT_DIR"/salome_fond.png,"$SCRIPT_DIR"/salome_fond@2x.png,icon_size=102,app=138x218,applications=520x218 \
+            --name "$SALOME_VERSION" --slim
     fi
 }
 
@@ -59,12 +61,19 @@ main() {
         init
     fi
     if [ -n "$PACKAGE" ]; then
-        build_prerequisite "$PACKAGE" 
-    elif [ "$ALL" -eq 0 ]; then 
-        build_all_prerequisites 
+        if [ "$PACKAGE" = "fork" ]; then
+            PACKAGE="GUI,SOLVERLAB,SHAPER,KERNEL,SALOMEBOOTSTRAP,GMSHPLUGIN,MEDCOUPLING,CONFIGURATION,HOMARD,YACS,YACSGEN,NETGENPLUGIN,ADAO_INTERFACE,PARAVISADDONS,COMPONENT,SHAPERSTUDY,FIELDS,SMESH,PARAVIS"
+        fi
+        if [ "$CHILDREN" -eq 0 ]; then
+            build_prerequisites_with_children "$PACKAGE"
+        else
+            build_prerequisite "$PACKAGE"
+        fi
+    elif [ "$ALL" -eq 0 ]; then
+        build_all_prerequisites
     fi
-    if [ "$DISPLAY" -eq 0 ]; then 
-        synthesis 
+    if [ "$DISPLAY" -eq 0 ]; then
+        synthesis
     fi
     exit 0
 }

@@ -29,6 +29,19 @@ build_prerequisite() {
     recovery_error "Compile $1 prerequisite failed"
 }
 
+build_prerequisites_with_children() {
+    "$SALOME_WORKSPACE"/SAT/sat compile "$SALOME_VERSION" -p "$1" \
+        --show --with_children > /tmp/output.txt 2> /dev/null
+
+    grep 'Not installed' /tmp/output.txt | cut -d " " -f 3 > /tmp/packages.txt \
+        2> /dev/null
+    grep 'Already installed' /tmp/output.txt | cut -d " " -f 3 >> /tmp/packages.txt \
+        2> /dev/null
+
+    len=$(grep -c ^ /tmp/packages.txt)
+    list_packages=$(tr '\n' ',' < /tmp/packages.txt)
+    build_prerequisite "$1,$list_packages"
+}
 
 build_all_prerequisites() {
     "$SALOME_WORKSPACE"/SAT/sat compile "$SALOME_VERSION" --show \

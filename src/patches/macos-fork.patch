@@ -1,5 +1,18 @@
+diff --git a/applications/SALOME-master-macOS.pyconf b/applications/SALOME-master-macOS.pyconf
+index 62dc686f..cd2401f4 100644
+--- a/applications/SALOME-master-macOS.pyconf
++++ b/applications/SALOME-master-macOS.pyconf
+@@ -279,7 +279,7 @@ APPLICATION :
+     properties :
+     {
+         mesa_launcher_in_package : "yes"
+-        git_server : 'tuleap'
++        git_server : 'github'
+         pip : 'yes'
+         pip_install_dir : 'python'
+         single_install_dir : "no"
 diff --git a/products/ADAO_INTERFACE.pyconf b/products/ADAO_INTERFACE.pyconf
-index ec599b7..0435c6c 100644
+index 30d017fe..7d22e0bb 100644
 --- a/products/ADAO_INTERFACE.pyconf
 +++ b/products/ADAO_INTERFACE.pyconf
 @@ -8,10 +8,9 @@ default :
@@ -16,7 +29,7 @@ index ec599b7..0435c6c 100644
      environ :
      {
 diff --git a/products/COMPONENT.pyconf b/products/COMPONENT.pyconf
-index 687502b..3283d4d 100644
+index 231be79b..9e199fc7 100644
 --- a/products/COMPONENT.pyconf
 +++ b/products/COMPONENT.pyconf
 @@ -7,10 +7,9 @@ default :
@@ -33,7 +46,7 @@ index 687502b..3283d4d 100644
      environ :
      {
 diff --git a/products/CONFIGURATION.pyconf b/products/CONFIGURATION.pyconf
-index 43ef8f3..be8fa36 100755
+index dd9347ac..5ee28d8b 100755
 --- a/products/CONFIGURATION.pyconf
 +++ b/products/CONFIGURATION.pyconf
 @@ -6,10 +6,9 @@ default :
@@ -50,7 +63,7 @@ index 43ef8f3..be8fa36 100755
      depend : [ ]
      source_dir : $APPLICATION.workdir + $VARS.sep + 'SOURCES' + $VARS.sep + $name
 diff --git a/products/FIELDS.pyconf b/products/FIELDS.pyconf
-index c6ff0c5..d696520 100755
+index 0255443e..b4ddecbf 100755
 --- a/products/FIELDS.pyconf
 +++ b/products/FIELDS.pyconf
 @@ -7,10 +7,9 @@ default :
@@ -67,7 +80,7 @@ index c6ff0c5..d696520 100755
      environ :
      {
 diff --git a/products/GMSHPLUGIN.pyconf b/products/GMSHPLUGIN.pyconf
-index 65b0d57..735d21b 100644
+index 810291af..6bbd9115 100644
 --- a/products/GMSHPLUGIN.pyconf
 +++ b/products/GMSHPLUGIN.pyconf
 @@ -7,10 +7,9 @@ default :
@@ -84,7 +97,7 @@ index 65b0d57..735d21b 100644
      environ :
      {
 diff --git a/products/GUI.pyconf b/products/GUI.pyconf
-index dbf35f5..3fd392b 100644
+index e4e0f99a..cb38f675 100644
 --- a/products/GUI.pyconf
 +++ b/products/GUI.pyconf
 @@ -8,10 +8,9 @@ default :
@@ -101,7 +114,7 @@ index dbf35f5..3fd392b 100644
      environ :
      {
 diff --git a/products/HOMARD.pyconf b/products/HOMARD.pyconf
-index 0c5cca2..708ab66 100644
+index ad50ed41..7d893578 100644
 --- a/products/HOMARD.pyconf
 +++ b/products/HOMARD.pyconf
 @@ -8,10 +8,9 @@ default :
@@ -118,7 +131,7 @@ index 0c5cca2..708ab66 100644
      environ :
      {
 diff --git a/products/KERNEL.pyconf b/products/KERNEL.pyconf
-index 302de78..be6543e 100644
+index fba88999..93e80777 100644
 --- a/products/KERNEL.pyconf
 +++ b/products/KERNEL.pyconf
 @@ -8,10 +8,9 @@ default :
@@ -135,7 +148,7 @@ index 302de78..be6543e 100644
      environ :
      {
 diff --git a/products/MEDCOUPLING.pyconf b/products/MEDCOUPLING.pyconf
-index cb60e4a..1e95ee4 100644
+index 3151f709..1a516059 100644
 --- a/products/MEDCOUPLING.pyconf
 +++ b/products/MEDCOUPLING.pyconf
 @@ -8,10 +8,9 @@ default :
@@ -152,7 +165,7 @@ index cb60e4a..1e95ee4 100644
      depend : [
                "boost",
 diff --git a/products/NETGENPLUGIN.pyconf b/products/NETGENPLUGIN.pyconf
-index 1778fd0..054a6ba 100755
+index 3f35d283..4a94e0df 100755
 --- a/products/NETGENPLUGIN.pyconf
 +++ b/products/NETGENPLUGIN.pyconf
 @@ -8,10 +8,9 @@ default :
@@ -169,7 +182,7 @@ index 1778fd0..054a6ba 100755
      environ :
      {
 diff --git a/products/PARAVIS.pyconf b/products/PARAVIS.pyconf
-index 2f0de30..4065bbc 100644
+index a82a6069..0901d099 100644
 --- a/products/PARAVIS.pyconf
 +++ b/products/PARAVIS.pyconf
 @@ -9,14 +9,17 @@ default :
@@ -194,7 +207,7 @@ index 2f0de30..4065bbc 100644
      }
      environ :
 diff --git a/products/PARAVISADDONS.pyconf b/products/PARAVISADDONS.pyconf
-index 0f17ac0..66860a5 100644
+index 9e96a838..546da929 100644
 --- a/products/PARAVISADDONS.pyconf
 +++ b/products/PARAVISADDONS.pyconf
 @@ -7,14 +7,13 @@ default :
@@ -216,7 +229,7 @@ index 0f17ac0..66860a5 100644
      environ :
      {
 diff --git a/products/SALOMEBOOTSTRAP.pyconf b/products/SALOMEBOOTSTRAP.pyconf
-index 90a1f49..9c43e10 100644
+index 5b6e32f2..8673e10c 100644
 --- a/products/SALOMEBOOTSTRAP.pyconf
 +++ b/products/SALOMEBOOTSTRAP.pyconf
 @@ -8,9 +8,9 @@ default :
@@ -232,7 +245,7 @@ index 90a1f49..9c43e10 100644
      environ :
      {
 diff --git a/products/SHAPER.pyconf b/products/SHAPER.pyconf
-index d710605..07630a4 100644
+index 491d52e5..31af0abb 100644
 --- a/products/SHAPER.pyconf
 +++ b/products/SHAPER.pyconf
 @@ -7,10 +7,9 @@ default :
@@ -249,7 +262,7 @@ index d710605..07630a4 100644
      environ :
      {
 diff --git a/products/SHAPERSTUDY.pyconf b/products/SHAPERSTUDY.pyconf
-index d50763f..6b6143d 100644
+index b1e8e124..85e42c63 100644
 --- a/products/SHAPERSTUDY.pyconf
 +++ b/products/SHAPERSTUDY.pyconf
 @@ -3,14 +3,13 @@ default :
@@ -271,7 +284,7 @@ index d50763f..6b6143d 100644
      environ :
      {
 diff --git a/products/SMESH.pyconf b/products/SMESH.pyconf
-index eb73dc4..58a0411 100644
+index ea5302bc..defadfdb 100644
 --- a/products/SMESH.pyconf
 +++ b/products/SMESH.pyconf
 @@ -9,10 +9,9 @@ default :
@@ -288,9 +301,25 @@ index eb73dc4..58a0411 100644
      }
      environ :
      {
-
+diff --git a/products/SOLVERLAB.pyconf b/products/SOLVERLAB.pyconf
+index a8f2d6f4..f6c5b784 100644
+--- a/products/SOLVERLAB.pyconf
++++ b/products/SOLVERLAB.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/solverlab.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "solverlab.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/solverlab.git"
++            github : "https://github.com/raphael-nabet/solverlab.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
 diff --git a/products/YACS.pyconf b/products/YACS.pyconf
-index 83d0130..ce1884c 100644
+index 98ce718b..497bb4d2 100644
 --- a/products/YACS.pyconf
 +++ b/products/YACS.pyconf
 @@ -8,10 +8,9 @@ default :
@@ -307,7 +336,7 @@ index 83d0130..ce1884c 100644
      environ :
      {
 diff --git a/products/YACSGEN.pyconf b/products/YACSGEN.pyconf
-index 9adbb41..794aa6e 100644
+index 8733fe19..3d176d89 100644
 --- a/products/YACSGEN.pyconf
 +++ b/products/YACSGEN.pyconf
 @@ -8,10 +8,9 @@ default :
@@ -318,23 +347,6 @@ index 9adbb41..794aa6e 100644
 -        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "yacsgen.git"
 -        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "tools/yacsgen.git"
 +            github : "https://github.com/raphael-nabet/yacsgen.git"
-       }
-+      git_commands: [ 'git switch support-for-macos-platform' ]
-     }
-     environ :
-     {
-diff --git a/products/SOLVERLAB.pyconf b/products/SOLVERLAB.pyconf
-index d316424..e1a5052 100644
---- a/products/SOLVERLAB.pyconf
-+++ b/products/SOLVERLAB.pyconf
-@@ -8,10 +8,9 @@ default :
-     {
-       repositories :
-       {
--        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/solverlab.git"
--        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "solverlab.git"
--        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/solverlab.git"
-+            github : "https://github.com/raphael-nabet/solverlab.git"
        }
 +      git_commands: [ 'git switch support-for-macos-platform' ]
      }

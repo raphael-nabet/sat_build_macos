@@ -9,6 +9,7 @@ help() {
       -t | --interactive            Enable interactive mode
       -i | --init                   Expose SAT_SALOME to SAT
       -p | --package                Build a specific package
+      -c | --with_children          Build packages with children
       -s | --show-progress-bar      Show the current progress of the installation
       -n | --no-prepare             Disable prepare step
       -w | --set-workspace          Set SALOME_WORKSPACE
