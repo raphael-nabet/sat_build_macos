@@ -32,11 +32,16 @@ git clone https://github.com/raphael-nabet/sat_salome.git SAT_SALOME
 ```
 > [!WARNING]
 > This project is still in development; make sure you are in the right branch.
+> macOS support is not yet available upstream.
+> The pull requests for the macOS port are still pending review. In the meantime,
+> apply the provided patch so that SAT_SALOME fetches the sources from the forks
+> that include macOS support:
 >```bash
->cd $MY_WORKSPACE/SAT_SALOME
+>cd $MY_WORKSPACE/SAT
 >git switch support-for-macos-platform
 >cd $MY_WORKSPACE/SAT_SALOME
 >git switch support-for-macos-platform
+>git apply ~/sat_build_macos/src/patches/macos-fork.patch
 >```
 
 Setup your installation parameters. For this example we are going to build SALOME-9.16.0

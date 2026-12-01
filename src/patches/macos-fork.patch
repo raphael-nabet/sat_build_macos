@@ -1,0 +1,342 @@
+diff --git a/products/ADAO_INTERFACE.pyconf b/products/ADAO_INTERFACE.pyconf
+index ec599b7..0435c6c 100644
+--- a/products/ADAO_INTERFACE.pyconf
++++ b/products/ADAO_INTERFACE.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/adao_interface.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "adao_interface.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/adao_interface.git"
++            github : "https://github.com/raphael-nabet/adao_interface.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/COMPONENT.pyconf b/products/COMPONENT.pyconf
+index 687502b..3283d4d 100644
+--- a/products/COMPONENT.pyconf
++++ b/products/COMPONENT.pyconf
+@@ -7,10 +7,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/component.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "component.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "samples/component.git"
++            github : "https://github.com/raphael-nabet/component.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/CONFIGURATION.pyconf b/products/CONFIGURATION.pyconf
+index 43ef8f3..be8fa36 100755
+--- a/products/CONFIGURATION.pyconf
++++ b/products/CONFIGURATION.pyconf
+@@ -6,10 +6,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/configuration.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "configuration.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "tools/configuration.git"
++            github : "https://github.com/raphael-nabet/configuration.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     depend : [ ]
+     source_dir : $APPLICATION.workdir + $VARS.sep + 'SOURCES' + $VARS.sep + $name
+diff --git a/products/FIELDS.pyconf b/products/FIELDS.pyconf
+index c6ff0c5..d696520 100755
+--- a/products/FIELDS.pyconf
++++ b/products/FIELDS.pyconf
+@@ -7,10 +7,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/med.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "med.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/med.git"
++            github : "https://github.com/raphael-nabet/med.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/GMSHPLUGIN.pyconf b/products/GMSHPLUGIN.pyconf
+index 65b0d57..735d21b 100644
+--- a/products/GMSHPLUGIN.pyconf
++++ b/products/GMSHPLUGIN.pyconf
+@@ -7,10 +7,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/gmshplugin.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "gmshplugin.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "plugins/gmshplugin.git"
++            github : "https://github.com/raphael-nabet/gmshplugin.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/GUI.pyconf b/products/GUI.pyconf
+index dbf35f5..3fd392b 100644
+--- a/products/GUI.pyconf
++++ b/products/GUI.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/gui.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "gui.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/gui.git"
++            github : "https://github.com/raphael-nabet/gui.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/HOMARD.pyconf b/products/HOMARD.pyconf
+index 0c5cca2..708ab66 100644
+--- a/products/HOMARD.pyconf
++++ b/products/HOMARD.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/homard.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "homard.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/homard.git"
++            github : "https://github.com/raphael-nabet/homard.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/KERNEL.pyconf b/products/KERNEL.pyconf
+index 302de78..be6543e 100644
+--- a/products/KERNEL.pyconf
++++ b/products/KERNEL.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/kernel.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "kernel.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/kernel.git"
++            github : "https://github.com/raphael-nabet/kernel.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/MEDCOUPLING.pyconf b/products/MEDCOUPLING.pyconf
+index cb60e4a..1e95ee4 100644
+--- a/products/MEDCOUPLING.pyconf
++++ b/products/MEDCOUPLING.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/medcoupling.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "medcoupling.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "tools/medcoupling.git"
++            github : "https://github.com/raphael-nabet/medcoupling.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     depend : [
+               "boost",
+diff --git a/products/NETGENPLUGIN.pyconf b/products/NETGENPLUGIN.pyconf
+index 1778fd0..054a6ba 100755
+--- a/products/NETGENPLUGIN.pyconf
++++ b/products/NETGENPLUGIN.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/netgenplugin.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "netgenplugin.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "plugins/netgenplugin.git"
++            github : "https://github.com/raphael-nabet/netgenplugin.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/PARAVIS.pyconf b/products/PARAVIS.pyconf
+index 2f0de30..4065bbc 100644
+--- a/products/PARAVIS.pyconf
++++ b/products/PARAVIS.pyconf
+@@ -9,14 +9,17 @@ default :
+       repositories :
+       {
+         tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/paravis.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "paravis.git"
++        github : "https://github.com/raphael-nabet/paravis.git"
+         gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/paravis.git"
+       }
+       git_commands: [
+                      'git config -f .gitmodules submodule.src/Plugins/MEDReader.url ../medreader',
+-                     'git config -f .git/config submodule.src/Plugins/MEDReader.url ../medreader',
++                     'git config -f .gitmodules submodule.src/Plugins/MEDReader.branch support-for-macos-platform',
+                      'git submodule sync',
+-                     'git submodule update --init --remote'
++                     'git submodule update --init --remote',
++                     'git -C src/Plugins/MEDReader fetch origin support-for-macos-platform:refs/remotes/origin/support-for-macos-platform',
++                     'git -C src/Plugins/MEDReader checkout -B support-for-macos-platform --track origin/support-for-macos-platform',
++                     'git switch support-for-macos-platform'
+                     ]
+     }
+     environ :
+diff --git a/products/PARAVISADDONS.pyconf b/products/PARAVISADDONS.pyconf
+index 0f17ac0..66860a5 100644
+--- a/products/PARAVISADDONS.pyconf
++++ b/products/PARAVISADDONS.pyconf
+@@ -7,14 +7,13 @@ default :
+     build_source : 'cmake'
+     cmake_options : '-DCMAKE_INSTALL_LIBDIR=lib'
+     get_source : "git"
+-    git_info :
++    git_info:
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/paravisaddons_common.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "paravisaddons_common.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/paravisaddons_common.git"
++            github : "https://github.com/raphael-nabet/paravisaddons_common.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/SALOMEBOOTSTRAP.pyconf b/products/SALOMEBOOTSTRAP.pyconf
+index 90a1f49..9c43e10 100644
+--- a/products/SALOMEBOOTSTRAP.pyconf
++++ b/products/SALOMEBOOTSTRAP.pyconf
+@@ -8,9 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/salome_bootstrap.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "salome_bootstrap.git"
++            github : "https://github.com/raphael-nabet/salome_bootstrap.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/SHAPER.pyconf b/products/SHAPER.pyconf
+index d710605..07630a4 100644
+--- a/products/SHAPER.pyconf
++++ b/products/SHAPER.pyconf
+@@ -7,10 +7,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/shaper.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "shaper.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/shaper.git"
++            github : "https://github.com/raphael-nabet/shaper.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/SHAPERSTUDY.pyconf b/products/SHAPERSTUDY.pyconf
+index d50763f..6b6143d 100644
+--- a/products/SHAPERSTUDY.pyconf
++++ b/products/SHAPERSTUDY.pyconf
+@@ -3,14 +3,13 @@ default :
+     name : "SHAPERSTUDY"
+     build_source : "cmake"
+     get_source : "git"
+-    git_info :
++    git_info:
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/shaper_study.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "shaper_study.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/shaper_study.git"
++            github : "https://github.com/raphael-nabet/shaper_study.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/SMESH.pyconf b/products/SMESH.pyconf
+index eb73dc4..58a0411 100644
+--- a/products/SMESH.pyconf
++++ b/products/SMESH.pyconf
+@@ -9,10 +9,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/smesh.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "smesh.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/smesh.git"
+-     }
++            github : "https://github.com/raphael-nabet/smesh.git"
++      }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+
+diff --git a/products/YACS.pyconf b/products/YACS.pyconf
+index 83d0130..ce1884c 100644
+--- a/products/YACS.pyconf
++++ b/products/YACS.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/yacs.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "yacs.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/yacs.git"
++            github : "https://github.com/raphael-nabet/yacs.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/YACSGEN.pyconf b/products/YACSGEN.pyconf
+index 9adbb41..794aa6e 100644
+--- a/products/YACSGEN.pyconf
++++ b/products/YACSGEN.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/yacsgen.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "yacsgen.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "tools/yacsgen.git"
++            github : "https://github.com/raphael-nabet/yacsgen.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
+diff --git a/products/SOLVERLAB.pyconf b/products/SOLVERLAB.pyconf
+index d316424..e1a5052 100644
+--- a/products/SOLVERLAB.pyconf
++++ b/products/SOLVERLAB.pyconf
+@@ -8,10 +8,9 @@ default :
+     {
+       repositories :
+       {
+-        tuleap : $PROJECTS.projects.salome.git_info.git_server.tuleap.url + "salome/solverlab.git"
+-        github : $PROJECTS.projects.salome.git_info.git_server.github.url + "solverlab.git"
+-        gitpub : $PROJECTS.projects.salome.git_info.git_server.gitpub.url + "modules/solverlab.git"
++            github : "https://github.com/raphael-nabet/solverlab.git"
+       }
++      git_commands: [ 'git switch support-for-macos-platform' ]
+     }
+     environ :
+     {
